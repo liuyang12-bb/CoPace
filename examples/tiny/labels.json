@@ -1,0 +1,14 @@
+{
+  "syn410-53101-000": "cpu_sensitive",
+  "syn410-53101-001": "cpu_sensitive",
+  "syn410-53101-002": "cpu_cache_sensitive",
+  "syn410-53101-003": "cpu_sensitive",
+  "syn410-53101-004": "low_sensitivity",
+  "syn410-53101-005": "cpu_cache_sensitive",
+  "syn410-53101-006": "cpu_cache_sensitive",
+  "syn410-53101-007": "cpu_cache_sensitive",
+  "syn410-53101-008": "low_sensitivity",
+  "syn410-53101-009": "cpu_sensitive",
+  "syn410-53101-010": "cpu_sensitive",
+  "syn410-53101-011": "cpu_sensitive"
+}

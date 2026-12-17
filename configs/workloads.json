@@ -1,0 +1,7 @@
+{
+  "W1": {"scene":"w90-quad-250", "input":"quad", "beta":0.25, "description":"90% WRN, four GPUs, 3x load"},
+  "W2": {"scene":"w90-quad-125", "input":"quad", "beta":0.125, "description":"Same arrivals as W1, half the loader budget"},
+  "W3": {"scene":"w60-normal-250", "input":"mixed", "beta":0.25, "description":"60% WRN, mixed widths, 3x load"},
+  "W4": {"scene":"raw250", "input":"philly", "beta":0.25, "description":"Philly windows, original arrival intervals"},
+  "W5": {"scene":"norm250", "input":"philly_scaled", "beta":0.25, "description":"Same Philly jobs under a compressed arrival clock"}
+}

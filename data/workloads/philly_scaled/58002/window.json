@@ -1,0 +1,9 @@
+{
+  "seed": 58002,
+  "jobs": 320,
+  "rounds": 6,
+  "clock": "x3",
+  "arrival_scale": 0.2901353965183752,
+  "source_span_s": 6204,
+  "realized_load": 2.7926668315972223
+}

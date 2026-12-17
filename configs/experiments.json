@@ -1,0 +1,19 @@
+{
+  "main": {
+    "workloads": ["W1", "W2", "W3", "W4", "W5"],
+    "policies": ["copace", "arena", "SRTF-Tune", "Sia-MIP", "Gavel-TP", "AFS-L", "AFS-Host"]
+  },
+  "ablation": {
+    "workloads": ["W1", "W2", "W3"],
+    "policies": ["copace", "fixed", "no-cpu", "no-host", "no-short", "no-gpu", "gpu-short"]
+  },
+  "confirmation": {
+    "input": "independent",
+    "workloads": ["W1", "W2"],
+    "policies": ["copace", "arena", "fixed", "SRTF-Tune", "Sia-MIP", "Gavel-TP", "AFS-L", "AFS-Host"]
+  },
+  "calibration": {
+    "workloads": ["W1", "W2"],
+    "policies": ["copace", "arena", "SRTF-Tune"]
+  }
+}

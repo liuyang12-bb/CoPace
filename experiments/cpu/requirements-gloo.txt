@@ -1,0 +1,7 @@
+# CPython 3.13.9, separate Gloo environment for training only.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.7.1+cpu
+torchvision==0.22.1+cpu
+psutil==7.2.2
+pillow==12.1.0
+numpy==2.2.6

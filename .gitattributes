@@ -1,0 +1,5 @@
+* text=auto eol=lf
+data/** -text whitespace=cr-at-eol
+results/** -text whitespace=cr-at-eol
+figures/** -text -whitespace
+*.md text eol=lf

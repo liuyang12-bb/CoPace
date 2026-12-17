@@ -1,0 +1,8 @@
+# CPython 3.13.9, CPU wheels. Keep separate from the simulator and Gloo envs.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.9.1+cpu
+torchvision==0.24.1+cpu
+psutil==7.2.2
+pillow==12.1.0
+numpy==2.2.6
+tiktoken==0.12.0
