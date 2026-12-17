@@ -13,14 +13,17 @@ CoPace 沿用 [Arena · EuroSys 2026](https://github.com/sjtu-epcc/arena/tree/87
 在已验证的 Windows x64、Python 3.10 环境中执行以下命令。Git 会按固定提交下载 Arena。若已有模拟器环境，可直接使用其中的 Python。
 
 ```powershell
-git clone --recurse-submodules https://github.com/liuyang12-bb/CoPace.git
+git clone https://github.com/liuyang12-bb/CoPace.git
 cd CoPace
+git submodule update --init -- vendor/arena
 py -3.10 -m venv .venv
 .venv\Scripts\python.exe -m pip install -r requirements.txt
 .venv\Scripts\python.exe simulator.py --input examples/tiny
 ```
 
-[示例输入](examples/tiny/)取自 W3 的前 12 个作业，适合检查安装。后文的 `python` 指该虚拟环境的解释器。若已克隆主仓库，执行 `git submodule update --init --recursive` 即可补齐依赖。离线复核已存结果只需要 Python 标准库。
+[示例输入](examples/tiny/)取自 W3 的前 12 个作业，适合检查安装。后文的 `python` 指该虚拟环境的解释器。离线复核已存结果只需要 Python 标准库。
+
+**仅初始化一层子模块。** Arena 上游的 `traces/elasticflow-traces` 没有登记下载地址，递归克隆会报错。CoPace 的实验使用本仓库的作业输入和 Arena 已附带的轨迹。若已遇到递归克隆报错，进入 CoPace 目录执行 `git submodule update --init -- vendor/arena` 即可。
 
 | 要做什么 | 命令 |
 | --- | --- |

@@ -31,7 +31,7 @@ DB_SHA = "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88"
 def check_arena():
     """Only trust the expected upstream checkout and database before Arena unpickles it."""
     if not (ARENA / ".git").exists():
-        raise FileNotFoundError("Run git submodule update --init --recursive from the project root")
+        raise FileNotFoundError("Run git submodule update --init -- vendor/arena from the project root")
 
     def git(*args):
         return subprocess.check_output(["git", "-C", str(ARENA), *args], text=True).strip()
